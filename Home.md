@@ -5,4 +5,4 @@
   - [Levantamiento de información](https://github.com/inventario-ingesoft1-M/Inventario-ingesoft/wiki/Requerimientos#levantamiento-de-informaci%C3%B3n)
   - [Análisis](https://github.com/inventario-ingesoft1-M/Inventario-ingesoft/wiki/Requerimientos#an%C3%A1lisis-de-etapas)
   - [Diseño](https://github.com/inventario-ingesoft1-M/Inventario-ingesoft/wiki/Requerimientos#dise%C3%B1o)
-- [Casos de uso](#Casos-de-uso)
+- [Casos de uso](https://github.com/inventario-ingesoft1-M/Inventario-ingesoft/wiki/Casos-de-uso/_edit)
