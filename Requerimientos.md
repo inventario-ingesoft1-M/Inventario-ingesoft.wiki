@@ -1,6 +1,47 @@
 ## Levantamiento de Información
 
+- Desarrollar una aplicación de inventario para una tienda que permita llevar un control de los recursos de la tienda, la cual tenga las siguientes características.
+
+    - Tener una interfaz que le facilite su uso al usuario y que sea agradable a la vista.
+
+    - Poseer una base de datos para el registro y control de los productos y ventas.
+
+    - Debe de permitir el ingreso de nuevos productos.
+
+    - Debe de permitir el editar los productos existentes.
+
+    - Debe permitir el eliminar los productos existentes.
+
+    - Debe de permitir registrar las ventas de los productos.
+
+    - Debe de permitir eliminar las ventas de los productos.
+
+    - Debe de permitir editar las ventas de los productos.
+
+    - Debe de permitir registrar la categoría de los productos.
+
+    - Debe de permitir eliminar la categoría de los productos.
+
+    - Debe de permitir editar la categoría de los productos.
+
 ## Análisis de etapas 
+
+- Usar el lenguaje de Java para el desarrollo de la aplicación.
+
+- Una interfaz gráfica desarrollada en HTML.
+
+- El uso de MySQL para el desarrollo de la base de datos.
+
+- La aplicación desarrollada en Java será de tipo web.
+
+- El equipo requiere conexión a internet.
+
+- La interfaz gráfica de la aplicación debe de mostrar información básica de los productos como 
+lo son: el código, nombre, descripción, stock, categoría, entre otros.
+
+- La aplicación debe de reflejar los datos de la base de datos.
+
+- Los cambios realizados en la aplicación deben de verse reflejados también en la base de datos.
 
 ## Diseño
 ### Etapas
